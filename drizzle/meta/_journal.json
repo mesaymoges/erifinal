@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1758834288188,
+      "tag": "0000_violet_nitro",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1758835687348,
+      "tag": "0001_chunky_jackpot",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1759528654745,
+      "tag": "0002_aromatic_magma",
+      "breakpoints": true
+    }
+  ]
+}

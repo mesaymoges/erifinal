@@ -1,0 +1,357 @@
+/* Updated: 2025-10-05T21:45:00.698Z */
+/* Updated: 2025-10-05T21:18:55.694Z */
+/* Updated: 2025-10-05T20:48:36.752Z */
+/* Updated: 2025-10-05T20:48:05.103Z */
+/* Updated: 2025-10-05T20:46:30.217Z */
+/* Updated: 2025-10-05T20:46:13.481Z */
+/* Updated: 2025-10-05T20:46:00.613Z */
+/* Updated: 2025-10-05T20:45:44.962Z */
+/* Updated: 2025-10-05T20:44:09.309Z */
+/* Updated: 2025-10-05T20:19:10.872Z */
+/* Updated: 2025-10-05T20:18:54.710Z */
+/* Updated: 2025-10-05T20:17:21.198Z */
+/* Updated: 2025-10-05T20:16:34.376Z */
+/* Updated: 2025-10-05T20:16:01.574Z */
+/* Updated: 2025-10-05T19:46:29.078Z */
+/* Updated: 2025-10-05T19:04:53.174Z */
+/* Updated: 2025-10-05T19:04:09.693Z */
+/* Updated: 2025-10-05T16:58:26.476Z */
+/* Updated: 2025-10-05T16:51:49.125Z */
+/* Updated: 2025-10-05T16:50:10.598Z */
+/* Updated: 2025-10-05T16:49:38.339Z */
+/* Updated: 2025-10-05T16:48:34.740Z */
+/* Updated: 2025-10-05T16:47:09.884Z */
+/* Updated: 2025-10-05T16:45:02.144Z */
+/* Updated: 2025-10-05T02:35:29.800Z */
+/* Updated: 2025-10-05T02:29:48.305Z */
+/* Updated: 2025-10-05T02:27:08.310Z */
+/* Updated: 2025-10-05T02:25:48.261Z */
+/* Updated: 2025-10-05T02:25:05.196Z */
+/* Updated: 2025-10-05T02:20:56.101Z */
+/* Updated: 2025-10-05T02:11:53.655Z */
+/* Updated: 2025-10-05T01:59:00.274Z */
+/* Updated: 2025-10-05T01:54:31.801Z */
+/* Updated: 2025-10-05T01:47:30.011Z */
+/* Updated: 2025-10-05T01:38:34.716Z */
+/* Updated: 2025-10-05T01:33:41.413Z */
+/* Updated: 2025-10-05T01:27:48.827Z */
+/* Updated: 2025-10-05T01:20:17.868Z */
+/* Updated: 2025-10-05T01:16:01.502Z */
+/* Updated: 2025-10-05T01:11:18.679Z */
+/* Updated: 2025-10-05T01:04:27.242Z */
+/* Updated: 2025-10-05T01:03:39.120Z */
+/* Updated: 2025-10-05T00:54:26.499Z */
+/* Updated: 2025-10-05T00:51:43.625Z */
+/* Updated: 2025-10-05T00:29:13.882Z */
+/* Updated: 2025-10-05T00:26:50.763Z */
+/* Updated: 2025-10-05T00:18:17.981Z */
+/* Updated: 2025-10-05T00:16:15.707Z */
+/* Updated: 2025-10-04T23:31:36.902Z */
+/* Updated: 2025-10-04T23:28:16.811Z */
+/* Updated: 2025-10-04T21:50:06.599Z */
+/* Updated: 2025-10-04T21:39:10.880Z */
+/* Updated: 2025-10-04T21:36:53.970Z */
+/* Updated: 2025-10-04T21:20:17.193Z */
+/* Updated: 2025-10-04T21:19:14.437Z */
+/* Updated: 2025-10-04T21:11:55.245Z */
+/* Updated: 2025-10-04T21:09:32.810Z */
+/* Updated: 2025-10-04T21:06:18.383Z */
+/* Updated: 2025-10-04T21:05:40.430Z */
+/* Updated: 2025-10-04T21:00:40.954Z */
+/* Updated: 2025-10-04T20:57:57.509Z */
+/* Updated: 2025-10-04T20:53:21.454Z */
+/* Updated: 2025-10-04T20:50:55.041Z */
+/* Updated: 2025-10-04T20:40:48.930Z */
+/* Updated: 2025-10-04T20:38:30.156Z */
+/* Updated: 2025-10-04T20:33:05.277Z */
+/* Updated: 2025-10-04T20:30:54.230Z */
+/* Updated: 2025-10-04T20:28:31.811Z */
+/* Updated: 2025-10-04T20:25:04.667Z */
+/* Updated: 2025-10-04T20:22:39.515Z */
+/* Updated: 2025-10-04T20:15:44.568Z */
+/* Updated: 2025-10-04T20:12:06.607Z */
+/* Updated: 2025-10-04T20:09:18.354Z */
+/* Updated: 2025-10-04T20:06:00.209Z */
+/* Updated: 2025-10-04T20:05:15.552Z */
+/* Updated: 2025-10-04T20:02:28.262Z */
+/* Updated: 2025-10-04T20:01:26.068Z */
+/* Updated: 2025-10-04T19:59:34.027Z */
+/* Updated: 2025-10-04T19:17:06.487Z */
+/* Updated: 2025-10-04T19:16:42.421Z */
+/* Updated: 2025-10-04T18:09:43.285Z */
+/* Updated: 2025-10-04T18:09:38.551Z */
+/* Updated: 2025-10-04T17:46:27.151Z */
+/* Updated: 2025-10-04T17:39:43.574Z */
+/* Updated: 2025-10-04T17:18:09.265Z */
+/* Updated: 2025-10-04T17:02:32.498Z */
+/* Updated: 2025-10-04T17:02:10.397Z */
+/* Updated: 2025-10-04T00:20:55.020Z */
+/* Updated: 2025-10-04T00:11:20.951Z */
+/* Updated: 2025-10-04T00:06:12.403Z */
+/* Updated: 2025-10-04T00:00:54.456Z */
+/* Updated: 2025-10-04T00:00:08.040Z */
+/* Updated: 2025-10-03T23:58:07.972Z */
+/* Updated: 2025-10-03T23:48:27.894Z */
+/* Updated: 2025-10-03T23:46:10.413Z */
+/* Updated: 2025-10-03T23:42:56.180Z */
+/* Updated: 2025-10-03T23:41:37.806Z */
+/* Updated: 2025-10-03T23:38:21.408Z */
+/* Updated: 2025-10-03T23:31:43.233Z */
+/* Updated: 2025-10-03T23:29:44.960Z */
+/* Updated: 2025-10-03T23:27:45.192Z */
+/* Updated: 2025-10-03T23:20:47.624Z */
+/* Updated: 2025-10-03T23:11:29.788Z */
+/* Updated: 2025-10-03T23:04:46.469Z */
+/* Updated: 2025-10-03T23:03:55.385Z */
+/* Updated: 2025-10-03T22:54:01.331Z */
+/* Updated: 2025-10-03T22:47:48.182Z */
+/* Updated: 2025-10-03T22:38:25.818Z */
+/* Updated: 2025-10-03T22:31:48.825Z */
+/* Updated: 2025-10-03T22:15:12.912Z */
+/* Updated: 2025-10-03T22:01:42.562Z */
+/* Updated: 2025-10-03T21:45:42.015Z */
+/* Updated: 2025-10-03T21:39:07.999Z */
+/* Updated: 2025-10-03T21:33:19.366Z */
+/* Updated: 2025-10-03T21:30:37.325Z */
+/* Updated: 2025-10-03T21:27:36.404Z */
+/* Updated: 2025-10-03T21:24:57.361Z */
+/* Updated: 2025-10-03T21:23:00.113Z */
+/* Updated: 2025-10-03T21:21:22.406Z */
+/* Updated: 2025-10-03T21:19:46.936Z */
+/* Updated: 2025-10-03T21:17:28.859Z */
+/* Updated: 2025-10-03T21:15:01.238Z */
+/* Updated: 2025-10-03T21:13:50.282Z */
+/* Updated: 2025-10-03T21:07:34.989Z */
+/* Updated: 2025-10-03T20:42:48.057Z */
+/* Updated: 2025-10-03T20:39:12.806Z */
+/* Updated: 2025-10-03T20:31:29.539Z */
+/* Updated: 2025-10-03T19:28:35.847Z */
+/* Updated: 2025-10-03T19:28:30.569Z */
+/* Updated: 2025-10-03T19:02:33.779Z */
+/* Updated: 2025-10-03T19:02:29.085Z */
+/* Updated: 2025-10-03T18:40:58.048Z */
+/* Updated: 2025-10-03T18:37:31.359Z */
+/* Updated: 2025-10-03T18:36:04.257Z */
+/* Updated: 2025-10-03T18:30:36.949Z */
+/* Updated: 2025-10-03T18:27:41.124Z */
+/* Updated: 2025-10-03T18:22:57.472Z */
+/* Updated: 2025-10-03T18:20:16.183Z */
+/* Updated: 2025-10-03T15:46:55.709Z */
+/* Updated: 2025-10-03T15:45:03.009Z */
+/* Updated: 2025-10-03T15:42:04.112Z */
+/* Updated: 2025-10-03T15:41:39.642Z */
+/* Updated: 2025-10-03T15:27:07.040Z */
+/* Updated: 2025-10-03T15:18:33.863Z */
+/* Updated: 2025-10-03T14:00:15.460Z */
+/* Updated: 2025-10-03T13:58:24.936Z */
+/* Updated: 2025-10-03T13:08:52.448Z */
+/* Updated: 2025-10-03T13:08:04.617Z */
+/* Updated: 2025-10-03T13:06:20.849Z */
+/* Updated: 2025-10-03T13:03:37.575Z */
+/* Updated: 2025-10-03T13:03:16.076Z */
+/* Updated: 2025-10-03T13:01:37.657Z */
+/* Updated: 2025-10-03T13:00:40.251Z */
+/* Updated: 2025-10-03T12:58:28.016Z */
+/* Updated: 2025-10-03T12:06:00.121Z */
+/* Updated: 2025-10-03T11:32:06.513Z */
+/* Updated: 2025-10-03T11:31:08.605Z */
+/* Updated: 2025-10-03T10:12:14.706Z */
+/* Updated: 2025-10-03T09:56:01.291Z */
+/* Updated: 2025-10-03T09:53:06.981Z */
+/* Updated: 2025-10-03T08:38:32.790Z */
+/* Updated: 2025-10-03T08:34:28.361Z */
+/* Updated: 2025-10-02T23:05:38.119Z */
+/* Updated: brand + system tokens (kept from your file) */
+/* ... your long update history here ... */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Lato:wght@400;500;700&family=Inter:wght@400;500;700&family=Roboto+Mono:wght@400;500;700&display=swap");
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+
+  /* ERI Brand tokens */
+  --eri-emerald: #007B3E;
+  --eri-deep-blue: #1E2A5E;
+  --eri-sun: #FDB813;
+  --eri-charcoal: #2E2E2E;
+  --eri-light: #F5F5F5;
+  --eri-accent-red: #D62828;
+
+  /* Back-compat aliases */
+  --brand-primary: var(--eri-emerald);
+  --brand-accent: var(--eri-sun);
+  --oa: #10B981;
+  --new: #3B82F6;
+  --ink: var(--eri-charcoal);
+  --slate: #64748B;
+  --bg: var(--eri-light);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Lato", "Inter", Arial, Helvetica, sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
+    font-weight: 700;
+  }
+  code, kbd, samp, pre, .font-data {
+    font-family: "Roboto Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  }
+}
+
+/* Hide Next.js error overlay portal */
+nextjs-portal {
+  display: none !important;
+}
+
+/* === NEW: Smooth scrolling & scrollbar polish === */
+html { scroll-behavior: smooth; }
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background-color: var(--eri-charcoal); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background-color: var(--eri-emerald); }
+
+/* === NEW: Reveal-on-scroll utilities === */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* === NEW: Hero overlay helper (if needed elsewhere) === */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.45) 0%,
+    rgba(0,0,0,0.28) 40%,
+    rgba(0,0,0,0.18) 70%,
+    rgba(0,0,0,0.00) 100%
+  );
+  z-index: 1;
+}
+
+/* Optional: responsive type nudges */
+h1 { font-size: clamp(2rem, 5vw, 4.5rem); line-height: 1.1; }
+h2 { font-size: clamp(1.5rem, 3vw, 2.5rem); }
