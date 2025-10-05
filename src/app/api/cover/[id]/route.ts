@@ -1,6 +1,9 @@
-// Force Node runtime so Storage download works consistently
+// src/app/api/cover/[id]/route.ts
+
+// ✅ Force Node runtime so Supabase Storage works reliably
 export const runtime = "nodejs";
 
+import type { NextRequest, RouteContext } from "next/server";
 import { NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 
@@ -17,7 +20,7 @@ const BUCKET = "covers";
  * We try four patterns:
  *  1) underscores for all non [a-zA-Z0-9_-]  -> https_openalex_org_W4412111158
  *  2) remove ALL non [a-zA-Z0-9]             -> httpsopenalexorgW4412111158
- *  3) KEEP letters/digits and DOTS only      -> httpsopenalex.orgW4412111158  <-- YOUR FILES
+ *  3) KEEP letters/digits and DOTS only      -> httpsopenalex.orgW4412111158
  *  4) original ID as-is (very unlikely, but harmless)
  *
  * And both .png and .jpg extensions.
@@ -25,7 +28,7 @@ const BUCKET = "covers";
 function candidates(id: string) {
   const a = id.replace(/[^a-zA-Z0-9_-]/g, "_");
   const b = id.replace(/[^a-zA-Z0-9]/g, "");
-  const c = id.replace(/[^a-zA-Z0-9.]/g, ""); // <-- keeps dots (matches your keys)
+  const c = id.replace(/[^a-zA-Z0-9.]/g, "");
   const originals = [id, decodeURIComponent(id)];
 
   const bases = [a, b, c, ...originals];
@@ -39,8 +42,13 @@ function candidates(id: string) {
   return Array.from(new Set(out));
 }
 
-export async function GET(_req: Request, { params }: { params: { id: string } }) {
-  const workId = params.id;
+export async function GET(
+  req: NextRequest,
+  ctx: RouteContext<"/api/cover/[id]">
+) {
+  // ✅ Important: Next.js 15 now makes params async
+  const { id } = await ctx.params;
+  const workId = id;
 
   for (const name of candidates(workId)) {
     const dl = await supabase.storage.from(BUCKET).download(name);
@@ -57,6 +65,6 @@ export async function GET(_req: Request, { params }: { params: { id: string } })
     }
   }
 
-  // If none matched, fall back (ensure this exists in /public)
-  return NextResponse.redirect("/cover-fallback.jpg", 302);
+  // ✅ Redirect to a fallback image in /public if nothing is found
+  return NextResponse.redirect(new URL("/cover-fallback.jpg", req.url), 302);
 }
